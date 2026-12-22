@@ -70,3 +70,10 @@ Imfundo will be developed incrementally, with a focus on accessibility, offline 
 
 
 
+## Backend Configuration
+### Environment Variables
+The backend requires the DB_PASSWORD environment variable for PostgreSQL authentication. Never commit actual passwords or credentials to GitHub.
+### Spring Boot Profiles
+- local: Uses the imfundo development database.
+- test: Uses the separate imfundo_test database.
+
