@@ -116,3 +116,25 @@ PowerShell execution policy restrictions may prevent the use of npm PowerShell s
 Use `npm.cmd` and `ng.cmd` in PowerShell when necessary.
 
 No database credentials or application secrets should be stored in frontend source files.
+
+## 10. Development Server Verification
+
+The Angular development server was successfully tested.
+
+Command:
+
+```powershell
+Set-Location .\frontend
+ng.cmd serve
+```
+
+Verification results:
+
+- Application compiled successfully.
+- Development server started successfully.
+- Local URL: `http://localhost:4200/`
+- Default Angular starter page loaded successfully in the browser.
+- Watch mode enabled.
+- Development server stopped successfully using `Ctrl + C`.
+
+Result: PASS
