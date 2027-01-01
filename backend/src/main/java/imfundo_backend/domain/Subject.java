@@ -1,0 +1,16 @@
+package imfundo_backend.domain;
+
+public enum Subject {
+    MATHEMATICS,
+    NATURAL_SCIENCES,
+    ENGLISH,
+    LIFE_SCIENCES,
+    PHYSICAL_SCIENCES,
+    ACCOUNTING,
+    BUSINESS_STUDIES,
+    ECONOMICS,
+    GEOGRAPHY,
+    HISTORY,
+    TECHNOLOGY,
+    COMPUTER_APPLICATIONS_TECHNOLOGY
+}
